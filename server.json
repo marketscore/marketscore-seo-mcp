@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.marketscore/marketscore-seo-mcp",
+  "description": "SEO in Claude or ChatGPT: Yandex Webmaster, Search Console, Metrica, Topvisor",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/marketscore/marketscore-seo-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://app.marketscore.ru/seo",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "marketscore-seo-mcp",
+      "version": "1.0.0",
+      "transport": { "type": "stdio" }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.marketscore.ru/api/mcp/seo"
+    }
+  ]
+}

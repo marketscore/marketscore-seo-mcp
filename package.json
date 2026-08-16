@@ -1,0 +1,64 @@
+{
+  "name": "marketscore-seo-mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.marketscore/marketscore-seo-mcp",
+  "description": "SEO MCP connector: Yandex Webmaster, Google Search Console, Yandex Metrica, Topvisor and Wordstat in Claude or ChatGPT — search queries, positions, indexation, SEO audit. Requires a MarketScore SEO plan (app.marketscore.ru/seo).",
+  "type": "module",
+  "bin": {
+    "marketscore-seo-mcp": "bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "seo",
+    "seo-mcp",
+    "seo-audit",
+    "yandex-webmaster",
+    "yandex webmaster",
+    "яндекс вебмастер",
+    "вебмастер",
+    "google-search-console",
+    "search-console",
+    "search console",
+    "yandex-metrica",
+    "яндекс метрика",
+    "topvisor",
+    "топвизор",
+    "wordstat",
+    "яндекс вордстат",
+    "позиции сайта",
+    "проверка позиций",
+    "индексация",
+    "core-web-vitals",
+    "pagespeed",
+    "ии для seo",
+    "нейросеть для seo",
+    "seo-продвижение",
+    "поисковая оптимизация",
+    "yandex",
+    "claude",
+    "chatgpt",
+    "cursor",
+    "ai",
+    "ai-seo",
+    "marketscore"
+  ],
+  "license": "MIT",
+  "homepage": "https://app.marketscore.ru/seo",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marketscore/marketscore-seo-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/marketscore/marketscore-seo-mcp/issues"
+  },
+  "author": "MarketScore (app.marketscore.ru)"
+}
